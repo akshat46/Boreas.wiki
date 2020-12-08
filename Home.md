@@ -3,20 +3,6 @@
 
 <p align="center">A decentralized encrypted offline chatting application.</p>
 
-## Table of Content
-
-- Functionalities
-- Architecture Overview
-- Models
-- Database Controllers
-- Events
-- Authentication
-- Online Messaging
-- Offline Messaging
-- Radio Messaging
-- Encryption
-- Notifications
-
 ## Functionalities
 
 Following are the major functionalities of boreas: 
