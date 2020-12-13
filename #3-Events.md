@@ -6,7 +6,7 @@ This was implemented using observer pattern.
 
 <p align="center"><img src="https://github.com/akshat46/boreas/blob/master/assets/observerpattern.png" width="500"></p>
 
-## Usage: 
+## Event IDs: 
 
 Each event instance is identified by the `id` of the event it represents. All the `id`s are predefined and only one instance with a given `id` is allowed. Following are the ids being used in the app: 
 
