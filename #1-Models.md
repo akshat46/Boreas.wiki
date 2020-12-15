@@ -26,10 +26,10 @@ This model extends `User` however the SQL table that saves this model only allow
 | `isLoggedIn` | boolean | Whether this user is currently logged in or not. If false, this user is deleted. |
 
 ### PotentialContact
-* This modal represents a potential contact object a (user that initiated a request to connect but isn't in our contacts). Structurally it is identical to the User modal above. The reason for making a separate modal for potential and nearby users (nearby is also identical to the user modal) is because it is easier to design around and easier to work in the code as well. Also this way to designing the modals saves us some overhead in the tables for checking between different types of users if we had done all the users in one table. The PotentialContact modal class can be found [here](https://github.com/akshat46/Boreas/blob/master/app/src/main/java/com/sjsu/boreas/Database/PotentialContacts/PotentialContacts.java). 
+* This modal represents a potential contact object a (user that initiated a request to connect but isn't in our contacts). Structurally it is identical to the User modal above. The reason for making a separate modal for potential and nearby users (nearby is also identical to the user modal) is because it is easier to design around and easier to work in the code as well. Also this way to designing the modals saves us some overhead in the tables for checking between different types of users if we had done all the users in one table.  
 
 ### NearbyUser
-* This modal is exactly the same as the User modal above. The class can be found on [this](https://github.com/akshat46/Boreas/blob/master/app/src/main/java/com/sjsu/boreas/Database/NearByUsers/NearByUsers.java) link.
+* This modal is exactly the same as the User modal above but it represents a user which is located near us and may or may not be in our contacts.  
 
 ### ChatMessage
 
@@ -41,7 +41,7 @@ This modal is used for the chat messages which will be sent between users.
 | `mssgText` | String | The actual text that the user wants to send. |
 | `time` | long | Time of the message sent. |
 | `isMyMssg` | boolean | Is message a sent message or a received message. |
-| `mssgType` | int | The type of the message (the different message types can be seen below and can be found in the [ChatMessage class](https://github.com/akshat46/Boreas/blob/master/app/src/main/java/com/sjsu/boreas/Database/Messages/ChatMessage.java).) |
+| `mssgType` | int | The type of the message (the different message types can be seen below and can be found in the ChatMessage modal class). |
 | `imgData` | String | If the message contains an image, the string data of that image will be stored here (this is not saved in the database locally). |
 | `imgUri` | String | After saving the image locally, the uri of that image is stored here. |
 | `contains_img` | boolean | Flag to tell us whether a message contains image or not. | 
