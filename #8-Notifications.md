@@ -3,8 +3,7 @@
 > * Following is the code where the notification is generation is being called inside [LocalDatabaseReference](https://github.com/akshat46/Boreas/blob/master/app/src/main/java/com/sjsu/boreas/Database/LocalDatabaseReference.java) class:
 
 `   public void saveChatMessageLocally(final ChatMessage message){
-        Log.e(TAG, SUB_TAG+"saving chat message locally");
-
+        ...
         AsyncTask.execute(new Runnable() {
             @Override
             public void run() {
