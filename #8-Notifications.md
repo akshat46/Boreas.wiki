@@ -17,4 +17,4 @@ public void saveChatMessageLocally(final ChatMessage message){
 ```
 
 ### CustomNotification
-* This [CustomeNotification](https://github.com/akshat46/Boreas/blob/master/app/src/main/java/com/sjsu/boreas/Notifications/CustomNotification.java) singleton class is initialized in the [MainActivity](https://github.com/akshat46/Boreas/blob/master/app/src/main/java/com/sjsu/boreas/MainActivity.java), and then used later, as above, to generated lock-screen notifications.
+* This [CustomNotification](https://github.com/akshat46/Boreas/blob/master/app/src/main/java/com/sjsu/boreas/Notifications/CustomNotification.java) singleton class is initialized in the [MainActivity](https://github.com/akshat46/Boreas/blob/master/app/src/main/java/com/sjsu/boreas/MainActivity.java), and then used later, as above, to generated lock-screen notifications.
