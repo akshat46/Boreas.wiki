@@ -25,8 +25,8 @@ This model extends `User` however the SQL table that saves this model only allow
 | `privateKey` | String | This user's private key. |
 | `isLoggedIn` | boolean | Whether this user is currently logged in or not. If false, this user is deleted. |
 
-### PotentialUser
-* This modal represents a potential contact object a (user that initiated a request to connect but isn't in our contacts). Structurally it is identical to the User modal above. The reason for making a separate modal for potential and nearby users (nearby is also identical to the user modal) is because it is easier to design around and easier to work in the code as well. Also this way to designing the modals saves us some overhead in the tables for checking between different types of users if we had done all the users in one table.  
+### PotentialContact
+* This modal represents a potential contact object a (user that initiated a request to connect but isn't in our contacts). Structurally it is identical to the User modal above. The reason for making a separate modal for potential and nearby users (nearby is also identical to the user modal) is because it is easier to design around and easier to work in the code as well. Also this way to designing the modals saves us some overhead in the tables for checking between different types of users if we had done all the users in one table. The PotentialContact modal class can be found [here](https://github.com/akshat46/Boreas/blob/master/app/src/main/java/com/sjsu/boreas/Database/PotentialContacts/PotentialContacts.java). 
 
 ### NearbyUser
 * This modal is exactly the same as the User modal above. The class can be found on [this](https://github.com/akshat46/Boreas/blob/master/app/src/main/java/com/sjsu/boreas/Database/NearByUsers/NearByUsers.java) link.
