@@ -24,7 +24,8 @@ Local chat functionality is based on sending a message several hops out to every
 
 Long-range messages work by sending the message to the 3 neighbors who are geographically closest to the recipient. Each step of the way, this process is repeated, with each middleman forwarding the message to the 3 of _their_ neighbors closest to the recipient. Due to the nature of a large mesh network, users won't always have full knowledge on every single device connected to it. To get around this, users are able to send such messages to any user they have come into contact with before, whether or not they are actually on the network. Such a message may not reach anyone, but in the case of an emergency, something is better than nothing.
 
-`    int forwardCount = 0;
+`CODE BELOW
+    int forwardCount = 0;
         NearByUsers recipient = new NearByUsers(message.recipient.uid, message.recipient.name, message.recipient.latitude, message.recipient.longitude, message.recipient.publicKey);
         List<NearByUsers> nearestUsers = localDatabaseReference.getClosestNearByUsers(recipient);
         message.addForwarder(MainActivity.currentUser.getUid());
@@ -72,7 +73,10 @@ See above how close by nodes who are trying to connect to each other would see t
 
 Devices switch between advertising and listening for other devices. Advertise broadcasts to other devices that a particular device is ready to be connected to. Listen, on the other hand, allows devices to respond back to advertisements that it is open to connecting to. Switching between each of these in random intervals allows new devices to join an existing mesh, and separate meshes to merge together.
 
-`public void advanceConnectionState(){
+`
+CODE BELOW
+
+public void advanceConnectionState(){
         Log.e(TAG, SUB_TAG+"advanceConnectionState");
         switch(connectionState){
             case 0:
