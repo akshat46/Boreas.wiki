@@ -6,7 +6,6 @@ Offline messaging is handled by the Google Nearby Connections API, which offers 
 Offline messages can contain either text or image media. The object that represents the message contains fields to store both the message text as well as the image data as a Base64 encoded String, allowing for it to be easily transferred like a message carrying mundane text.
 
 `  
-    //@ColumnInfo(name = "imgData")
     public String imgData;
 
     @ColumnInfo(name = "imgUri")
@@ -27,6 +26,7 @@ Local chat functionality is based on sending a message several hops out to every
 Long-range messages work by sending the message to the 3 neighbors who are geographically closest to the recipient. Each step of the way, this process is repeated, with each middleman forwarding the message to the 3 of _their_ neighbors closest to the recipient. Due to the nature of a large mesh network, users won't always have full knowledge on every single device connected to it. To get around this, users are able to send such messages to any user they have come into contact with before, whether or not they are actually on the network. Such a message may not reach anyone, but in the case of an emergency, something is better than nothing.
 
 `
+
 int forwardCount = 0;
         NearByUsers recipient = new NearByUsers(message.recipient.uid, message.recipient.name, message.recipient.latitude, message.recipient.longitude, message.recipient.publicKey);
         List<NearByUsers> nearestUsers = localDatabaseReference.getClosestNearByUsers(recipient);
@@ -50,7 +50,9 @@ int forwardCount = 0;
                 }
             }
         }
+
 `
+
 The above code sends the message to the 3 neighbors who are geographically closest to the recipient. The listener code for receiving such a message contains a similar algorithm, forwarding the message to its 3 closest neighbors closest to the recipient.
 
 ##  Encrypt and Decrypt private messages so only the recipient can read them
